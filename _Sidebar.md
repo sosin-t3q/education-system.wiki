@@ -4,6 +4,8 @@
   <summary>
     💬 데일리 스크럼
   </summary>
+  <ul>
+   <li><a href="#">2023년 6월 07일</a></li>
  </details>
 
  <details>
