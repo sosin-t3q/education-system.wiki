@@ -5,7 +5,7 @@
     💬 데일리 스크럼
   </summary>
   <ul>
-   <li><a href="#">2023년 6월 07일</a></li>
+   <li><a href="https://github.com/sosin-t3q/education-system/wiki/2023%EB%85%84-06%EC%9B%94-07%EC%9D%BC">2023년 6월 07일</a></li>
    <li><a href="#">2023년 6월 08일</a></li>
    <li><a href="#">2023년 6월 09일</a></li>
   </ul>
