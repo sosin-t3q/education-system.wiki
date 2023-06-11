@@ -6,6 +6,9 @@
   </summary>
   <ul>
    <li><a href="#">2023년 6월 07일</a></li>
+   <li><a href="#">2023년 6월 08일</a></li>
+   <li><a href="#">2023년 6월 09일</a></li>
+  </ul>
  </details>
 
  <details>
@@ -21,3 +24,8 @@
  </details>
 
 <h1> 📚 Ground Rule</h1>
+<ul>
+ <li><a href="#">커밋 컨벤션</a></li>
+ <li><a href="#">코딩 컨벤션</a></li>
+ <li><a href="#">브랜치 컨벤션</a></li>
+</ul>
