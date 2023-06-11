@@ -25,7 +25,7 @@
 
 <h1> 📚 Ground Rule</h1>
 <ul>
- <li><a href="#">커밋 컨벤션</a></li>
+ <li><a href="https://github.com/sosin-t3q/education-system/wiki/%F0%9F%A4%99%F0%9F%8F%BB-%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98">커밋 컨벤션</a></li>
  <li><a href="#">코딩 컨벤션</a></li>
  <li><a href="#">브랜치 컨벤션</a></li>
 </ul>
