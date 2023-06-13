@@ -3,6 +3,7 @@
 <h2> sosin <img src="https://camo.githubusercontent.com/e8e7b06ecf583bc040eb60e44eb5b8e0ecc5421320a92929ce21522dbc34c891/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f6876524a434c467a6361737252346961377a2f67697068792e676966" width="35" data-canonical-src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" style="max-width: 100%;" /> </h2>
 
 sosin의 React Project의 오신것을 환영합니다!😎 
+
 팀 그라운드 룰, 데일리 스크럼 및 스프린트 회고의 과정들의 기록들을 남기는 공간입니다🗓️
 
 ## 👫🏻 sosin 프로젝트의 구성원
