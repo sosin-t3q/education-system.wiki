@@ -6,7 +6,7 @@ sosin의 React Project의 오신것을 환영합니다!😎
 
 팀 그라운드 룰, 데일리 스크럼 및 스프린트 회고의 과정들의 기록들을 남기는 공간입니다🗓️
 
-## 👫🏻 sosin 프로젝트의 구성원
+## 👫🏻 프로젝트 멤버
 |김진우 [<br>(kimjinwoo)](https://github.com/rlawlsdn263)|현지수 [<br>(hyunzsu)](https://github.com/hyunzsu)| 김도현 [<br>(kimzeze)](https://github.com/kimzeze)|채하은 [<br>(chaehaeun)](https://github.com/chaehaeun)
 |---|---|---|---|
 |![김진우](https://avatars.githubusercontent.com/u/108773199?v=4)|![현지수](https://avatars.githubusercontent.com/u/108773199?v=4)|![김도현](https://avatars.githubusercontent.com/u/108773199?v=4)|![채하은](https://avatars.githubusercontent.com/u/108773199?v=4)|
